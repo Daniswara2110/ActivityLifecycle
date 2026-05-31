@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ActivityLightcycle</string>
+    <string name="btn_open">Open Second Activity</string>
+    <string name="hello_world">Hello World!</string>
+</resources>
